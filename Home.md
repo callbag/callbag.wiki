@@ -1,4 +1,4 @@
-Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callbag utilities. Feel free to add a new one to the list:
+Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callbag utilities. Names are prefixed with `callbag-*` on npm. Feel free to add a new one to the list:
 
 ### Source factories
 
