@@ -1,3 +1,59 @@
-Welcome to the Callbag wiki!
+Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callbag utilities. Feel free to add a new one to the list:
 
+### Source factories
 
+- [animation-frames](https://github.com/aaronshaf/callbag-animation-frames)
+- [from](https://github.com/jadbox/callbag-from)
+- [fromObs](https://github.com/staltz/callbag-from-obs)
+- [fromIter](https://github.com/staltz/callbag-from-iter)
+- [fromEvent](https://github.com/staltz/callbag-from-event)
+- [fromPromise](https://github.com/staltz/callbag-from-promise)
+- [gamepads](https://github.com/aaronshaf/callbag-gamepads)
+- [keyboard](https://github.com/aaronshaf/callbag-keyboard)
+- [interval](https://github.com/staltz/callbag-interval)
+
+### Sink factories
+
+- [forEach](https://github.com/staltz/callbag-for-each)
+- [iterate](https://github.com/staltz/callbag-iterate)
+- [observe](https://github.com/staltz/callbag-observe)
+- [subscribe](https://github.com/zebulonj/callbag-subscribe)
+
+### Transformation operators
+
+- [ap](https://github.com/shatteredaestheic/callbag-ap)
+- [flatten](https://github.com/staltz/callbag-flatten)
+- [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
+- [map](https://github.com/staltz/callbag-map)
+- [scan](https://github.com/staltz/callbag-scan)
+
+### Filtering operators
+
+- [filter](https://github.com/staltz/callbag-filter)
+- [first](https://github.com/MartyJiang/callbag-first)
+- [last](https://github.com/MartyJiang/callbag-last)
+- [skip](https://github.com/staltz/callbag-skip)
+- [take](https://github.com/staltz/callbag-take)
+
+### Combination operators
+
+- [combine](https://github.com/staltz/callbag-combine)
+- [concat](https://github.com/staltz/callbag-concat)
+- [merge](https://github.com/staltz/callbag-merge)
+- [sample](https://github.com/staltz/callbag-sample)
+
+### Utilities
+
+- [behavior-subject](https://github.com/zebulonj/callbag-behavior-subject)
+- [pipe](https://github.com/staltz/callbag-pipe)
+- [pump](https://github.com/zebulonj/callbag-pump)
+- [share](https://github.com/staltz/callbag-share)
+- [subject](https://github.com/staltz/callbag-subject)
+- [to-async-iterable](https://github.com/staltz/callbag-to-async-iterable)
+- [to-iterable](https://github.com/staltz/callbag-to-iterable)
+- [worker](https://www.npmjs.com/package/callbag-worker)
+
+### Misc
+
+- [pipe-me](https://github.com/sartaj/pipe-me)
+- [pseudo-rxjs](https://github.com/staltz/callbag-pseudo-rxjs)
