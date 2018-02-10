@@ -42,13 +42,16 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [merge](https://github.com/staltz/callbag-merge)
 - [sample](https://github.com/staltz/callbag-sample)
 
-### Utilities
+### Multicasting
 
-- [behavior-subject](https://github.com/zebulonj/callbag-behavior-subject)
-- [pipe](https://github.com/staltz/callbag-pipe)
-- [pump](https://github.com/zebulonj/callbag-pump)
 - [share](https://github.com/staltz/callbag-share)
 - [subject](https://github.com/staltz/callbag-subject)
+- [behavior-subject](https://github.com/zebulonj/callbag-behavior-subject)
+
+### Utilities
+
+- [pipe](https://github.com/staltz/callbag-pipe)
+- [pump](https://github.com/zebulonj/callbag-pump)
 - [to-async-iterable](https://github.com/staltz/callbag-to-async-iterable)
 - [to-iterable](https://github.com/staltz/callbag-to-iterable)
 - [worker](https://www.npmjs.com/package/callbag-worker)
