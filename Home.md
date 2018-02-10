@@ -1,20 +1,20 @@
-Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callbag utilities. Names are prefixed with `callbag-*` on npm. Feel free to add a new one to the list:
+Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callbag utilities. Names are almost always prefixed with `callbag-*` on npm. Feel free to add a new one to the list:
 
 ### Source factories
 
 - [animation-frames](https://github.com/aaronshaf/callbag-animation-frames)
 - [from](https://github.com/jadbox/callbag-from)
-- [fromObs](https://github.com/staltz/callbag-from-obs)
-- [fromIter](https://github.com/staltz/callbag-from-iter)
-- [fromEvent](https://github.com/staltz/callbag-from-event)
-- [fromPromise](https://github.com/staltz/callbag-from-promise)
+- [from-obs](https://github.com/staltz/callbag-from-obs)
+- [from-iter](https://github.com/staltz/callbag-from-iter)
+- [from-event](https://github.com/staltz/callbag-from-event)
+- [from-promise](https://github.com/staltz/callbag-from-promise)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
 
 ### Sink factories
 
-- [forEach](https://github.com/staltz/callbag-for-each)
+- [for-each](https://github.com/staltz/callbag-for-each)
 - [iterate](https://github.com/staltz/callbag-iterate)
 - [observe](https://github.com/staltz/callbag-observe)
 - [subscribe](https://github.com/zebulonj/callbag-subscribe)
