@@ -25,6 +25,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [flatten](https://github.com/staltz/callbag-flatten)
 - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
 - [map](https://github.com/staltz/callbag-map)
+- [map-to](https://github.com/krawaller/callbag-map-to)
 - [scan](https://github.com/staltz/callbag-scan)
 
 ### Filtering operators
@@ -41,6 +42,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [concat](https://github.com/staltz/callbag-concat)
 - [merge](https://github.com/staltz/callbag-merge)
 - [sample](https://github.com/staltz/callbag-sample)
+- [start-with](https://github.com/krawaller/callbag-start-with)
 
 ### Multicasting
 
@@ -50,6 +52,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ### Utilities
 
+- [latest](https://github.com/krawaller/callbag-latest)
 - [pipe](https://github.com/staltz/callbag-pipe)
 - [pump](https://github.com/zebulonj/callbag-pump)
 - [tap](https://github.com/krawaller/callbag-tap)
