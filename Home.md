@@ -7,8 +7,10 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [from-obs](https://github.com/staltz/callbag-from-obs)
 - [from-iter](https://github.com/staltz/callbag-from-iter)
 - [from-event](https://github.com/staltz/callbag-from-event)
+- [from-delegated-event](https://github.com/krawaller/callbag-from-delegated-event)
 - [from-promise](https://github.com/staltz/callbag-from-promise)
 - [from-pull-stream](https://github.com/staltz/callbag-from-pull-stream)
+- [from-stream](https://github.com/jaw977/callbag-from-stream)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
@@ -43,6 +45,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [combine](https://github.com/staltz/callbag-combine)
 - [concat](https://github.com/staltz/callbag-concat)
 - [merge](https://github.com/staltz/callbag-merge)
+- [merge-with](https://github.com/krawaller/callbag-merge-with)
 - [sample](https://github.com/staltz/callbag-sample)
 - [start-with](https://github.com/krawaller/callbag-start-with)
 
