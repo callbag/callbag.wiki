@@ -8,6 +8,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [from-iter](https://github.com/staltz/callbag-from-iter)
 - [from-event](https://github.com/staltz/callbag-from-event)
 - [from-promise](https://github.com/staltz/callbag-from-promise)
+- [from-pull-stream](https://github.com/staltz/callbag-from-pull-stream)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
