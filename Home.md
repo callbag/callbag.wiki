@@ -69,5 +69,6 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ### Misc
 
+- [basics](https://github.com/staltz/callbag-basics)
 - [pipe-me](https://github.com/sartaj/pipe-me)
 - [pseudo-rxjs](https://github.com/staltz/callbag-pseudo-rxjs)
