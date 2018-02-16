@@ -60,6 +60,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [to-awaitable](https://github.com/staltz/callbag-to-awaitable)
 - [to-async-iterable](https://github.com/staltz/callbag-to-async-iterable)
 - [to-iterable](https://github.com/staltz/callbag-to-iterable)
+- [to-pull-stream](https://github.com/staltz/callbag-to-pull-stream)
 - [worker](https://www.npmjs.com/package/callbag-worker)
 
 ### Misc
