@@ -3,17 +3,18 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Source factories
 
 - [animation-frames](https://github.com/aaronshaf/callbag-animation-frames)
-- [from](https://github.com/jadbox/callbag-from)
-- [from-obs](https://github.com/staltz/callbag-from-obs)
-- [from-iter](https://github.com/staltz/callbag-from-iter)
-- [from-event](https://github.com/staltz/callbag-from-event)
-- [from-delegated-event](https://github.com/krawaller/callbag-from-delegated-event)
-- [from-promise](https://github.com/staltz/callbag-from-promise)
-- [from-pull-stream](https://github.com/staltz/callbag-from-pull-stream)
-- [from-stream](https://github.com/jaw977/callbag-from-stream)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
+- *Conversion from*:
+  - [from](https://github.com/jadbox/callbag-from)
+  - [from-obs](https://github.com/staltz/callbag-from-obs)
+  - [from-iter](https://github.com/staltz/callbag-from-iter)
+  - [from-event](https://github.com/staltz/callbag-from-event)
+  - [from-delegated-event](https://github.com/krawaller/callbag-from-delegated-event)
+  - [from-promise](https://github.com/staltz/callbag-from-promise)
+  - [from-pull-stream](https://github.com/staltz/callbag-from-pull-stream)
+  - [from-stream](https://github.com/jaw977/callbag-from-stream)
 
 ### Sink factories
 
@@ -21,6 +22,12 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [iterate](https://github.com/staltz/callbag-iterate)
 - [observe](https://github.com/staltz/callbag-observe)
 - [subscribe](https://github.com/zebulonj/callbag-subscribe)
+- *Conversion to*:
+  - [to-awaitable](https://github.com/staltz/callbag-to-awaitable)
+  - [to-async-iterable](https://github.com/staltz/callbag-to-async-iterable)
+  - [to-iterable](https://github.com/staltz/callbag-to-iterable)
+  - [to-pull-stream](https://github.com/staltz/callbag-to-pull-stream)
+  - [to-rxjs](https://github.com/staltz/callbag-to-rxjs)
 
 ### Transformation operators
 
@@ -63,11 +70,6 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [proxy](https://github.com/krawaller/callbag-proxy)
 - [pump](https://github.com/zebulonj/callbag-pump)
 - [tap](https://github.com/krawaller/callbag-tap)
-- [to-awaitable](https://github.com/staltz/callbag-to-awaitable)
-- [to-async-iterable](https://github.com/staltz/callbag-to-async-iterable)
-- [to-iterable](https://github.com/staltz/callbag-to-iterable)
-- [to-pull-stream](https://github.com/staltz/callbag-to-pull-stream)
-- [to-rxjs](https://github.com/staltz/callbag-to-rxjs)
 - [worker](https://www.npmjs.com/package/callbag-worker)
 
 ### Misc
