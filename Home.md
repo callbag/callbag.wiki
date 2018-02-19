@@ -58,7 +58,9 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Utilities
 
 - [latest](https://github.com/krawaller/callbag-latest)
+- [mock](https://github.com/krawaller/callbag-mock)
 - [pipe](https://github.com/staltz/callbag-pipe)
+- [proxy](https://github.com/krawaller/callbag-proxy)
 - [pump](https://github.com/zebulonj/callbag-pump)
 - [tap](https://github.com/krawaller/callbag-tap)
 - [to-awaitable](https://github.com/staltz/callbag-to-awaitable)
