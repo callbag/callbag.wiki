@@ -35,6 +35,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [flatten](https://github.com/staltz/callbag-flatten)
 - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
 - [map](https://github.com/staltz/callbag-map)
+- [map-delve](https://github.com/jaw977/callbag-map-delve)
 - [map-to](https://github.com/krawaller/callbag-map-to)
 - [scan](https://github.com/staltz/callbag-scan)
 - [with-previous](https://github.com/krawaller/callbag-with-previous)
