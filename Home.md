@@ -41,6 +41,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ### Filtering operators
 
+- [debounce](https://github.com/atomrc/callbag-debounce)
 - [filter](https://github.com/staltz/callbag-filter)
 - [first](https://github.com/MartyJiang/callbag-first)
 - [last](https://github.com/MartyJiang/callbag-last)
