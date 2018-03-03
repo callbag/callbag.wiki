@@ -38,6 +38,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [map-delve](https://github.com/jaw977/callbag-map-delve)
 - [map-to](https://github.com/krawaller/callbag-map-to)
 - [scan](https://github.com/staltz/callbag-scan)
+- [switch-map](https://github.com/avinashcodes/callbag-switch-map)
 - [with-previous](https://github.com/krawaller/callbag-with-previous)
 
 ### Filtering operators
