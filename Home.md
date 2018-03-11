@@ -40,12 +40,14 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [map-to](https://github.com/krawaller/callbag-map-to)
 - [scan](https://github.com/staltz/callbag-scan)
 - [switch-map](https://github.com/avinashcodes/callbag-switch-map)
+- [throttle](https://github.com/fasiha/callbag-throttle)
 - [with-previous](https://github.com/krawaller/callbag-with-previous)
 
 ### Filtering operators
 
 - [debounce](https://github.com/atomrc/callbag-debounce)
 - [filter](https://github.com/staltz/callbag-filter)
+- [filter-promise](https://github.com/fasiha/callbag-filter-promise)
 - [first](https://github.com/MartyJiang/callbag-first)
 - [last](https://github.com/MartyJiang/callbag-last)
 - [skip](https://github.com/staltz/callbag-skip)
