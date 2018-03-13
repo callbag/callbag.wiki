@@ -35,6 +35,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [ap](https://github.com/shatteredaestheic/callbag-ap)
 - [flatten](https://github.com/staltz/callbag-flatten)
 - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
+- [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
 - [map](https://github.com/staltz/callbag-map)
 - [map-delve](https://github.com/jaw977/callbag-map-delve)
 - [map-to](https://github.com/krawaller/callbag-map-to)
