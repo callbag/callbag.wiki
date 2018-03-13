@@ -33,6 +33,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Transformation operators
 
 - [ap](https://github.com/shatteredaestheic/callbag-ap)
+- [flat-map](https://github.com/avinashcodes/callbag-flat-map)
 - [flatten](https://github.com/staltz/callbag-flatten)
 - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
