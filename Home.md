@@ -56,6 +56,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ### Combination operators
 
+- [cartesian-product](https://github.com/fasiha/callbag-cartesian-product)
 - [combine](https://github.com/staltz/callbag-combine)
 - [concat](https://github.com/staltz/callbag-concat)
 - [merge](https://github.com/staltz/callbag-merge)
