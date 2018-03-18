@@ -40,7 +40,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [map](https://github.com/staltz/callbag-map)
 - [map-delve](https://github.com/jaw977/callbag-map-delve)
 - [map-to](https://github.com/krawaller/callbag-map-to)
-- [map-when] (https://github.com/franciscotln/callbag-map-when)
+- [map-when](https://github.com/franciscotln/callbag-map-when)
 - [scan](https://github.com/staltz/callbag-scan)
 - [switch-map](https://github.com/avinashcodes/callbag-switch-map)
 - [throttle](https://github.com/fasiha/callbag-throttle)
