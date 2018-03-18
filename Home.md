@@ -54,6 +54,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
 - [first](https://github.com/MartyJiang/callbag-first)
 - [last](https://github.com/MartyJiang/callbag-last)
+- [reject](https://github.com/franciscotln/callbag-reject)
 - [skip](https://github.com/staltz/callbag-skip)
 - [take](https://github.com/staltz/callbag-take)
 
