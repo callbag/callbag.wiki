@@ -57,6 +57,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [reject](https://github.com/franciscotln/callbag-reject)
 - [skip](https://github.com/staltz/callbag-skip)
 - [take](https://github.com/staltz/callbag-take)
+- [take-until](https://github.com/franciscotln/callbag-take-until)
 
 ### Combination operators
 
