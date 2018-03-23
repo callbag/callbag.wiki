@@ -50,6 +50,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Filtering operators
 
 - [debounce](https://github.com/atomrc/callbag-debounce)
+_ [drop-repeats](https://github.com/franciscotln/callbag-drop-repeats)
 - [filter](https://github.com/staltz/callbag-filter)
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
 - [first](https://github.com/MartyJiang/callbag-first)
