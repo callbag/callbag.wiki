@@ -41,6 +41,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [map-delve](https://github.com/jaw977/callbag-map-delve)
 - [map-to](https://github.com/krawaller/callbag-map-to)
 - [map-when](https://github.com/franciscotln/callbag-map-when)
+- [pairwise](https://github.com/Andarist/callbag-pairwise)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [scan](https://github.com/staltz/callbag-scan)
 - [switch-map](https://github.com/avinashcodes/callbag-switch-map)
@@ -50,6 +51,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Filtering operators
 
 - [debounce](https://github.com/atomrc/callbag-debounce)
+- [distinct-until-changed](https://github.com/Andarist/callbag-distinct-until-changed)
 - [drop-repeats](https://github.com/franciscotln/callbag-drop-repeats)
 - [filter](https://github.com/staltz/callbag-filter)
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
