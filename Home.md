@@ -3,6 +3,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Source factories
 
 - [animation-frames](https://github.com/aaronshaf/callbag-animation-frames)
+- [create](https://github.com/franciscotln/callbag-create)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
