@@ -54,6 +54,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [debounce](https://github.com/atomrc/callbag-debounce)
 - [distinct-until-changed](https://github.com/Andarist/callbag-distinct-until-changed)
 - [drop-repeats](https://github.com/franciscotln/callbag-drop-repeats)
+- [drop-until](https://github.com/Andarist/callbag-drop-until)
 - [filter](https://github.com/staltz/callbag-filter)
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
 - [first](https://github.com/MartyJiang/callbag-first)
