@@ -38,6 +38,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [flat-map](https://github.com/avinashcodes/callbag-flat-map)
 - [map-promise](https://github.com/janryWang/callbag-map-promise)
 - [flatten](https://github.com/staltz/callbag-flatten)
+- [delay](https://github.com/janryWang/callbag-delay)
 - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
 - [map](https://github.com/staltz/callbag-map)
