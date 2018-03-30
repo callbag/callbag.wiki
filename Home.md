@@ -8,6 +8,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
 - [pausable-interval](https://github.com/staltz/callbag-pausable-interval)
+- [timer](https://github.com/Andarist/callbag-timer)
 - *Conversion from*:
   - [from](https://github.com/jadbox/callbag-from)
   - [from-obs](https://github.com/staltz/callbag-from-obs)
