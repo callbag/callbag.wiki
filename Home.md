@@ -8,6 +8,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [interval](https://github.com/staltz/callbag-interval)
 - [pausable-interval](https://github.com/staltz/callbag-pausable-interval)
+- [reddit](https://github.com/jamen/callbag-reddit)
 - [timer](https://github.com/Andarist/callbag-timer)
 - *Conversion from*:
   - [from](https://github.com/jadbox/callbag-from)
@@ -97,10 +98,9 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Misc
 
 - [basics](https://github.com/staltz/callbag-basics)
+- [couchdb](https://www.npmjs.com/package/callbag-couchdb)
+- [hashbag](https://www.npmjs.com/package/hashbag)
 - [pipe-me](https://github.com/sartaj/pipe-me)
 - [pseudo-rxjs](https://github.com/staltz/callbag-pseudo-rxjs)
 - [react-callbag-subject](https://github.com/aaronshaf/react-callbag-subject)
-
-### Redux middleware
-
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
