@@ -77,6 +77,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [merge-with](https://github.com/krawaller/callbag-merge-with)
 - [sample](https://github.com/staltz/callbag-sample)
 - [sample-combine](https://github.com/krawaller/callbag-sample-combine)
+- [sample-when](https://github.com/Andarist/callbag-sample-when)
 - [start-with](https://github.com/krawaller/callbag-start-with)
 
 ### Multicasting
