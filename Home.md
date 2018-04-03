@@ -83,9 +83,10 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ### Multicasting
 
+- [behavior-subject](https://github.com/zebulonj/callbag-behavior-subject)
+- [remember](https://github.com/Andarist/callbag-remember)
 - [share](https://github.com/staltz/callbag-share)
 - [subject](https://github.com/staltz/callbag-subject)
-- [behavior-subject](https://github.com/zebulonj/callbag-behavior-subject)
 
 ### Utilities
 
