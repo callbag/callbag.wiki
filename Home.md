@@ -75,6 +75,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [concat](https://github.com/staltz/callbag-concat)
 - [merge](https://github.com/staltz/callbag-merge)
 - [merge-with](https://github.com/krawaller/callbag-merge-with)
+- [pull-when](https://github.com/Andarist/callbag-pull-when)
 - [sample](https://github.com/staltz/callbag-sample)
 - [sample-combine](https://github.com/krawaller/callbag-sample-combine)
 - [sample-when](https://github.com/Andarist/callbag-sample-when)
