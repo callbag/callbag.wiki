@@ -6,6 +6,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [create](https://github.com/franciscotln/callbag-create)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
+- [lazy](https://github.com/franciscotln/callbag-lazy)
 - [interval](https://github.com/staltz/callbag-interval)
 - [pausable-interval](https://github.com/staltz/callbag-pausable-interval)
 - [reddit](https://github.com/jamen/callbag-reddit)
