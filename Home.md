@@ -93,6 +93,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 - [latest](https://github.com/krawaller/callbag-latest)
 - [mock](https://github.com/krawaller/callbag-mock)
+- [operate](https://github.com/franciscotln/callbag-operate)
 - [pipe](https://github.com/staltz/callbag-pipe)
 - [proxy](https://github.com/krawaller/callbag-proxy)
 - [pump](https://github.com/zebulonj/callbag-pump)
