@@ -1,1 +1,1 @@
-###### [93 packages](https://www.npmjs.com/search?q=callbag)
+###### [95 packages](https://www.npmjs.com/search?q=callbag)
