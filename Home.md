@@ -108,4 +108,5 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pipe-me](https://github.com/sartaj/pipe-me)
 - [pseudo-rxjs](https://github.com/staltz/callbag-pseudo-rxjs)
 - [react-callbag-subject](https://github.com/aaronshaf/react-callbag-subject)
+- [reduxbag](https://github.com/jamesb3ll/reduxbag)
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
