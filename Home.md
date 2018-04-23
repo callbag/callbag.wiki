@@ -9,6 +9,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [lazy](https://github.com/franciscotln/callbag-lazy)
 - [interval](https://github.com/staltz/callbag-interval)
 - [pausable-interval](https://github.com/staltz/callbag-pausable-interval)
+- [range](https://github.com/franciscotln/callbag-range)
 - [reddit](https://github.com/jamen/callbag-reddit)
 - [timer](https://github.com/Andarist/callbag-timer)
 - *Conversion from*:
