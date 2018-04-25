@@ -100,6 +100,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pump](https://github.com/zebulonj/callbag-pump)
 - [tap](https://github.com/krawaller/callbag-tap)
 - [worker](https://www.npmjs.com/package/callbag-worker)
+- [trace](https://github.com/willisplummer/callbag-trace)
 
 ### Misc
 
