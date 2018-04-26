@@ -114,3 +114,4 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [react-callbag-subject](https://github.com/aaronshaf/react-callbag-subject)
 - [reduxbag](https://github.com/jamesb3ll/reduxbag)
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
+- [react-callbag-listener](https://github.com/erikras/react-callbag-listener)
