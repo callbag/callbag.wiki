@@ -65,6 +65,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [drop-until](https://github.com/Andarist/callbag-drop-until)
 - [filter](https://github.com/staltz/callbag-filter)
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
+- [find](https://github.com/franciscotln/callbag-find)
 - [first](https://github.com/MartyJiang/callbag-first)
 - [last](https://github.com/MartyJiang/callbag-last)
 - [reject](https://github.com/franciscotln/callbag-reject)
