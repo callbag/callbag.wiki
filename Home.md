@@ -63,6 +63,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [distinct-until-changed](https://github.com/Andarist/callbag-distinct-until-changed)
 - [drop-repeats](https://github.com/franciscotln/callbag-drop-repeats)
 - [drop-until](https://github.com/Andarist/callbag-drop-until)
+- [element-at](https://github.com/Andarist/callbag-element-at)
 - [filter](https://github.com/staltz/callbag-filter)
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
 - [find](https://github.com/franciscotln/callbag-find)
