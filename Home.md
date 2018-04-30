@@ -40,6 +40,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Transformation operators
 
 - [ap](https://github.com/shatteredaesthetic/callbag-ap)
+- [concat-map](https://github.com/Andarist/callbag-concat-map)
 - [exhaust-map](https://github.com/Andarist/callbag-exhaust-map)
 - [flat-map](https://github.com/avinashcodes/callbag-flat-map)
 - [map-promise](https://github.com/janryWang/callbag-map-promise)
