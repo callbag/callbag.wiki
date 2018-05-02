@@ -4,6 +4,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 - [animation-frames](https://github.com/aaronshaf/callbag-animation-frames)
 - [create](https://github.com/franciscotln/callbag-create)
+- [empty](https://github.com/Andarist/callbag-empty)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [lazy](https://github.com/franciscotln/callbag-lazy)
