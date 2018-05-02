@@ -8,6 +8,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [keyboard](https://github.com/aaronshaf/callbag-keyboard)
 - [lazy](https://github.com/franciscotln/callbag-lazy)
 - [interval](https://github.com/staltz/callbag-interval)
+- [never](https://github.com/Andarist/callbag-never)
 - [pausable-interval](https://github.com/staltz/callbag-pausable-interval)
 - [range](https://github.com/franciscotln/callbag-range)
 - [reddit](https://github.com/jamen/callbag-reddit)
