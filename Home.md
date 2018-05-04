@@ -67,6 +67,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 - [debounce](https://github.com/atomrc/callbag-debounce)
 - [distinct-until-changed](https://github.com/Andarist/callbag-distinct-until-changed)
+- [drop-after](https://github.com/Andarist/callbag-drop-after)
 - [drop-repeats](https://github.com/franciscotln/callbag-drop-repeats)
 - [drop-until](https://github.com/Andarist/callbag-drop-until)
 - [element-at](https://github.com/Andarist/callbag-element-at)
