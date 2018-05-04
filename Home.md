@@ -56,6 +56,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [map-to](https://github.com/krawaller/callbag-map-to)
 - [map-when](https://github.com/franciscotln/callbag-map-when)
 - [pairwise](https://github.com/Andarist/callbag-pairwise)
+- [pausable](https://github.com/erikras/callbag-pausable)
 - [pluck](https://github.com/Andarist/callbag-pluck)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [scan](https://github.com/staltz/callbag-scan)
