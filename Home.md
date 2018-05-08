@@ -16,6 +16,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [timer](https://github.com/Andarist/callbag-timer)
 - *Conversion from*:
   - [from](https://github.com/jadbox/callbag-from)
+  - [from-function](https://github.com/krawaller/callbag-from-function)
   - [from-obs](https://github.com/staltz/callbag-from-obs)
   - [from-iter](https://github.com/staltz/callbag-from-iter)
   - [from-event](https://github.com/staltz/callbag-from-event)
@@ -117,6 +118,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Misc
 
 - [basics](https://github.com/staltz/callbag-basics)
+- [connect-react](https://github.com/krawaller/callbag-connect-react)
 - [couchdb](https://www.npmjs.com/package/callbag-couchdb)
 - [hashbag](https://www.npmjs.com/package/hashbag)
 - [pipe-me](https://github.com/sartaj/pipe-me)
