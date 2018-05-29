@@ -78,6 +78,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [find](https://github.com/franciscotln/callbag-find)
 - [first](https://github.com/MartyJiang/callbag-first)
 - [last](https://github.com/MartyJiang/callbag-last)
+- [partition](https://github.com/Andarist/callbag-partition)
 - [reject](https://github.com/franciscotln/callbag-reject)
 - [skip](https://github.com/staltz/callbag-skip)
 - [take](https://github.com/staltz/callbag-take)
