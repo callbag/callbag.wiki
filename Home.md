@@ -120,6 +120,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Misc
 
 - [basics](https://github.com/staltz/callbag-basics)
+- [callbags](https://github.com/mixmix/callbags)
 - [connect-react](https://github.com/krawaller/callbag-connect-react)
 - [couchdb](https://www.npmjs.com/package/callbag-couchdb)
 - [hashbag](https://www.npmjs.com/package/hashbag)
