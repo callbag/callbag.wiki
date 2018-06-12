@@ -46,13 +46,11 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [delay](https://github.com/janryWang/callbag-delay)
 - [loop](https://github.com/Andarist/callbag-loop)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
-- [pairwise](https://github.com/Andarist/callbag-pairwise)
+- [pairwise](https://github.com/Andarist/callbag-pairwise) (similar: [with-previous](https://github.com/krawaller/callbag-with-previous))
 - [pausable](https://github.com/erikras/callbag-pausable)
-- [pluck](https://github.com/Andarist/callbag-pluck)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [scan](https://github.com/staltz/callbag-scan)
 - [throttle](https://github.com/fasiha/callbag-throttle)
-- [with-previous](https://github.com/krawaller/callbag-with-previous)
 - *map*:
   - [callback](https://github.com/Jan-Jan/callbag-callback)
   - [map](https://github.com/staltz/callbag-map)
@@ -60,6 +58,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
   - [map-promise](https://github.com/janryWang/callbag-map-promise)
   - [map-to](https://github.com/krawaller/callbag-map-to)
   - [map-when](https://github.com/franciscotln/callbag-map-when)
+  - [pluck](https://github.com/Andarist/callbag-pluck)
 - *flattening*:
   - [concat-map](https://github.com/Andarist/callbag-concat-map)
   - [exhaust-map](https://github.com/Andarist/callbag-exhaust-map)
