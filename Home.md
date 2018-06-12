@@ -43,28 +43,30 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Transformation operators
 
 - [ap](https://github.com/shatteredaesthetic/callbag-ap)
-- [callback](https://github.com/Jan-Jan/callbag-callback)
-- [concat-map](https://github.com/Andarist/callbag-concat-map)
 - [delay](https://github.com/janryWang/callbag-delay)
-- [exhaust-map](https://github.com/Andarist/callbag-exhaust-map)
-- [flat-map](https://github.com/avinashcodes/callbag-flat-map)
-- [flatten](https://github.com/staltz/callbag-flatten)
-- [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
 - [loop](https://github.com/Andarist/callbag-loop)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
-- [map](https://github.com/staltz/callbag-map)
-- [map-delve](https://github.com/jaw977/callbag-map-delve)
-- [map-promise](https://github.com/janryWang/callbag-map-promise)
-- [map-to](https://github.com/krawaller/callbag-map-to)
-- [map-when](https://github.com/franciscotln/callbag-map-when)
 - [pairwise](https://github.com/Andarist/callbag-pairwise)
 - [pausable](https://github.com/erikras/callbag-pausable)
 - [pluck](https://github.com/Andarist/callbag-pluck)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [scan](https://github.com/staltz/callbag-scan)
-- [switch-map](https://github.com/avinashcodes/callbag-switch-map)
 - [throttle](https://github.com/fasiha/callbag-throttle)
 - [with-previous](https://github.com/krawaller/callbag-with-previous)
+- *map*:
+  - [callback](https://github.com/Jan-Jan/callbag-callback)
+  - [map](https://github.com/staltz/callbag-map)
+  - [map-delve](https://github.com/jaw977/callbag-map-delve)
+  - [map-promise](https://github.com/janryWang/callbag-map-promise)
+  - [map-to](https://github.com/krawaller/callbag-map-to)
+  - [map-when](https://github.com/franciscotln/callbag-map-when)
+- *flattening*:
+  - [concat-map](https://github.com/Andarist/callbag-concat-map)
+  - [exhaust-map](https://github.com/Andarist/callbag-exhaust-map)
+  - [flat-map](https://github.com/avinashcodes/callbag-flat-map)
+  - [flatten](https://github.com/staltz/callbag-flatten)
+  - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
+  - [switch-map](https://github.com/avinashcodes/callbag-switch-map)
 
 ### Filtering operators
 
