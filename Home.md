@@ -131,6 +131,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [reduxbag](https://github.com/jamesb3ll/reduxbag)
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
 - [react-callbag-listener](https://github.com/erikras/react-callbag-listener)
+- [store](https://github.com/Risto-Stevcev/callbag-store)
 
 ## In other languages
 
