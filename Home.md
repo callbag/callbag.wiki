@@ -43,6 +43,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 ### Transformation operators
 
 - [ap](https://github.com/shatteredaesthetic/callbag-ap)
+- [buffer-until](https://www.npmjs.com/package/callbag-buffer-until)
 - [delay](https://github.com/janryWang/callbag-delay)
 - [loop](https://github.com/Andarist/callbag-loop)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
@@ -103,6 +104,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 - [behavior-subject](https://github.com/zebulonj/callbag-behavior-subject)
 - [remember](https://github.com/Andarist/callbag-remember)
+- [replay-all](https://github.com/ds82/callbag-replay-all)
 - [share](https://github.com/staltz/callbag-share)
 - [subject](https://github.com/staltz/callbag-subject)
 
