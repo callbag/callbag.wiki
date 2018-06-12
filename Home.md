@@ -130,3 +130,8 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [reduxbag](https://github.com/jamesb3ll/reduxbag)
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
 - [react-callbag-listener](https://github.com/erikras/react-callbag-listener)
+
+## In other languages
+
+- [Wonka (ReasonML)](https://wonka.kitten.sh/)
+- [py-callbag-basics (Python)](https://github.com/nsantini/py-callbag-basics)
