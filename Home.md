@@ -135,5 +135,6 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ## In other languages
 
-- [Wonka (ReasonML)](https://wonka.kitten.sh/)
+- [bs-callbag (BuckleScript)](https://www.npmjs.com/package/@mobily/bs-callbag)
 - [py-callbag-basics (Python)](https://github.com/nsantini/py-callbag-basics)
+- [Wonka (ReasonML)](https://wonka.kitten.sh/)
