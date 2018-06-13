@@ -118,6 +118,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [proxy](https://github.com/krawaller/callbag-proxy)
 - [pump](https://github.com/zebulonj/callbag-pump)
 - [tap](https://github.com/krawaller/callbag-tap)
+- [websocket](https://github.com/lwojciechowski/callbag-websocket)
 - [worker](https://www.npmjs.com/package/callbag-worker)
 - [trace](https://github.com/willisplummer/callbag-trace)
 
@@ -136,7 +137,6 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
 - [react-callbag-listener](https://github.com/erikras/react-callbag-listener)
 - [store](https://github.com/Risto-Stevcev/callbag-store)
-- [websocket](https://github.com/lwojciechowski/callbag-websocket)
 
 ## In other languages
 
