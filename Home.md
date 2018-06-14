@@ -46,6 +46,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [ap](https://github.com/shatteredaesthetic/callbag-ap)
 - [buffer-until](https://www.npmjs.com/package/callbag-buffer-until)
 - [delay](https://github.com/janryWang/callbag-delay)
+- [group](https://github.com/ramiel/callbag-group)
 - [loop](https://github.com/Andarist/callbag-loop)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
 - [pairwise](https://github.com/Andarist/callbag-pairwise) (similar: [with-previous](https://github.com/krawaller/callbag-with-previous))
