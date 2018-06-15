@@ -54,6 +54,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [scan](https://github.com/staltz/callbag-scan)
 - [throttle](https://github.com/fasiha/callbag-throttle)
+- [wait](https://github.com/franciscotln/callbag-wait)
 - *map*:
   - [callback](https://github.com/Jan-Jan/callbag-callback)
   - [map](https://github.com/staltz/callbag-map)
