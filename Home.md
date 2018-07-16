@@ -39,6 +39,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
   - [to-async-iterable](https://github.com/staltz/callbag-to-async-iterable)
   - [to-iterable](https://github.com/staltz/callbag-to-iterable)
   - [to-pull-stream](https://github.com/staltz/callbag-to-pull-stream)
+  - [to-promise](https://github.com/Andarist/callbag-to-promise)
   - [to-rxjs](https://github.com/staltz/callbag-to-rxjs)
 
 ### Transformation operators
