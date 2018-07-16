@@ -46,6 +46,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 - [ap](https://github.com/shatteredaesthetic/callbag-ap)
 - [buffer](https://github.com/Andarist/callbag-buffer)
+- [buffer-time](https://github.com/Andarist/callbag-buffer-time)
 - [buffer-until](https://www.npmjs.com/package/callbag-buffer-until)
 - [delay](https://github.com/janryWang/callbag-delay)
 - [group](https://github.com/ramiel/callbag-group)
