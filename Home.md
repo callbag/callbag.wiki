@@ -98,6 +98,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [cartesian-product](https://github.com/fasiha/callbag-cartesian-product)
 - [combine](https://github.com/staltz/callbag-combine)
 - [concat](https://github.com/staltz/callbag-concat)
+- [concat-with](https://github.com/Andarist/callbag-concat-with)
 - [merge](https://github.com/staltz/callbag-merge)
 - [merge-with](https://github.com/krawaller/callbag-merge-with)
 - [pull-when](https://github.com/Andarist/callbag-pull-when)
