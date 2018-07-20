@@ -13,6 +13,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pausable-interval](https://github.com/staltz/callbag-pausable-interval)
 - [range](https://github.com/franciscotln/callbag-range)
 - [reddit](https://github.com/jamen/callbag-reddit)
+- [throw-error](https://github.com/Andarist/callbag-throw-error)
 - [timer](https://github.com/Andarist/callbag-timer)
 - *Conversion from*:
   - [from](https://github.com/jadbox/callbag-from)
