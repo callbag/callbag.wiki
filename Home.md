@@ -22,6 +22,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
   - [from-iter](https://github.com/staltz/callbag-from-iter)
   - [from-event](https://github.com/staltz/callbag-from-event)
   - [from-event-pattern](https://github.com/Andarist/callbag-from-event-pattern)
+  - [from-events](https://github.com/sartaj/callbag-from-events)
   - [from-delegated-event](https://github.com/krawaller/callbag-from-delegated-event)
   - [from-promise](https://github.com/staltz/callbag-from-promise)
   - [from-pull-stream](https://github.com/staltz/callbag-from-pull-stream)
