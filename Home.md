@@ -88,6 +88,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [filter-promise](https://github.com/fasiha/callbag-filter-promise)
 - [find](https://github.com/franciscotln/callbag-find)
 - [first](https://github.com/MartyJiang/callbag-first)
+- [keep-sequences](https://github.com/derhuerst/callbag-keep-sequences)
 - [last](https://github.com/MartyJiang/callbag-last)
 - [partition](https://github.com/Andarist/callbag-partition)
 - [reject](https://github.com/franciscotln/callbag-reject)
