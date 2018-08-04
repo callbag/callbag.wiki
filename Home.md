@@ -95,6 +95,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [skip](https://github.com/staltz/callbag-skip)
 - [take](https://github.com/staltz/callbag-take)
 - [take-until](https://github.com/franciscotln/callbag-take-until)
+- [take-while](https://github.com/Andarist/callbag-take-while)
 
 ### Combination operators
 
