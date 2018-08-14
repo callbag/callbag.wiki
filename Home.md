@@ -124,6 +124,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 ### Utilities
 
+- [graceful](https://github.com/mperktold/callbag-graceful)
 - [latest](https://github.com/krawaller/callbag-latest)
 - [mock](https://github.com/krawaller/callbag-mock)
 - [operate](https://github.com/franciscotln/callbag-operate)
