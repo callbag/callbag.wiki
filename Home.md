@@ -74,6 +74,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
   - [concat-map](https://github.com/Andarist/callbag-concat-map)
   - [exhaust-map](https://github.com/Andarist/callbag-exhaust-map)
   - [flat-map](https://github.com/avinashcodes/callbag-flat-map)
+  - [flat-map-lazy](https://github.com/mperktold/callbag-flat-map-lazy)
   - [flatten](https://github.com/staltz/callbag-flatten)
   - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
   - [switch-map](https://github.com/avinashcodes/callbag-switch-map)
