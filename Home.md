@@ -160,3 +160,4 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [bs-callbag (BuckleScript)](https://www.npmjs.com/package/@mobily/bs-callbag)
 - [py-callbag (Python)](https://github.com/nsantini/py-callbag)
 - [Wonka (ReasonML)](https://wonka.kitten.sh/)
+- [bs-callbag-basics (BuckleScript)](https://github.com/Risto-Stevcev/bs-callbag-basics) 
