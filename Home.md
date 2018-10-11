@@ -155,6 +155,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
 - [store](https://github.com/Risto-Stevcev/callbag-store)
 - [element](https://github.com/Risto-Stevcev/callbag-element)
+- [html](https://github.com/Risto-Stevcev/callbag-html)
 
 ## In other languages
 
