@@ -157,6 +157,8 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [store](https://github.com/Risto-Stevcev/callbag-store)
 - [element](https://github.com/Risto-Stevcev/callbag-element)
 - [html](https://github.com/Risto-Stevcev/callbag-html)
+- [use-callbag](https://github.com/Andarist/use-callbag)
+- [use-value-callbag](https://github.com/Andarist/use-value-callbag)
 
 ## In other languages
 
