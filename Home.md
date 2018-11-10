@@ -4,6 +4,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 
 - [animation-frames](https://github.com/aaronshaf/callbag-animation-frames)
 - [create](https://github.com/franciscotln/callbag-create)
+- [defer](https://github.com/Andarist/callbag-defer)
 - [duration-progress](https://github.com/Andarist/callbag-duration-progress)
 - [empty](https://github.com/Andarist/callbag-empty)
 - [gamepads](https://github.com/aaronshaf/callbag-gamepads)
@@ -61,6 +62,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pausable](https://github.com/erikras/callbag-pausable)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [scan](https://github.com/staltz/callbag-scan)
+- [timestamp](https://github.com/Andarist/callbag-timestamp)
 - [throttle](https://github.com/fasiha/callbag-throttle)
 - [wait](https://github.com/franciscotln/callbag-wait)
 - *map*:
