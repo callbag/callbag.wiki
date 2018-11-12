@@ -61,6 +61,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pairwise](https://github.com/Andarist/callbag-pairwise) (similar: [with-previous](https://github.com/krawaller/callbag-with-previous))
 - [pausable](https://github.com/erikras/callbag-pausable)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
+- [retry](https://github.com/Andarist/callbag-retry)
 - [scan](https://github.com/staltz/callbag-scan)
 - [time-interval](https://github.com/Andarist/callbag-time-interval)
 - [timestamp](https://github.com/Andarist/callbag-timestamp)
