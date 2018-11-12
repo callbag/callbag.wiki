@@ -139,6 +139,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pump](https://github.com/zebulonj/callbag-pump)
 - [tap](https://github.com/krawaller/callbag-tap)
 - [tap-up](https://github.com/Andarist/callbag-tap-up)
+- [timeout](https://github.com/Andarist/callbag-timeout)
 - [websocket](https://github.com/lwojciechowski/callbag-websocket)
 - [worker](https://www.npmjs.com/package/callbag-worker)
 - [trace](https://github.com/willisplummer/callbag-trace)
