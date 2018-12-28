@@ -60,6 +60,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [loop](https://github.com/Andarist/callbag-loop)
 - [lossless-throttle](https://github.com/fasiha/callbag-lossless-throttle)
 - [pairwise](https://github.com/Andarist/callbag-pairwise) (similar: [with-previous](https://github.com/krawaller/callbag-with-previous))
+- [pause](https://github.com/felixdrp/callbag-pause)
 - [pausable](https://github.com/erikras/callbag-pausable)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
 - [retry](https://github.com/Andarist/callbag-retry)
