@@ -33,6 +33,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
   - [from-pull-stream](https://github.com/staltz/callbag-from-pull-stream)
   - [from-stream](https://github.com/jaw977/callbag-from-stream)
   - [from-verbose](https://www.npmjs.com/package/callbag-from-verbose)
+  - [interleave](https://github.com/franciscotln/callbag-interleave)
   - [of](https://github.com/Andarist/callbag-of)
 
 ### Sink factories
