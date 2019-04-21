@@ -85,6 +85,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
   - [flat-map-lazy](https://github.com/mperktold/callbag-flat-map-lazy)
   - [flatten](https://github.com/staltz/callbag-flatten)
   - [flatten-iter](https://github.com/aaronshaf/callbag-flatten-iter)
+  - [merge-all](https://github.com/mperktold/callbag-merge-all)
   - [switch-map](https://github.com/avinashcodes/callbag-switch-map)
 
 ### Filtering operators
