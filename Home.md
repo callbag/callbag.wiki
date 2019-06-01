@@ -56,6 +56,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [buffer](https://github.com/Andarist/callbag-buffer)
 - [buffer-time](https://github.com/Andarist/callbag-buffer-time)
 - [buffer-until](https://www.npmjs.com/package/callbag-buffer-until)
+- [cut](https://www.npmjs.com/package/callbag-cut)
 - [delay](https://github.com/janryWang/callbag-delay)
 - [group](https://github.com/ramiel/callbag-group)
 - [loop](https://github.com/Andarist/callbag-loop)
