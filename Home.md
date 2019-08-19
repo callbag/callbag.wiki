@@ -164,6 +164,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [react-callbag-listener](https://github.com/erikras/react-callbag-listener)
 - [react-callbag-subject](https://github.com/aaronshaf/react-callbag-subject)
 - [map-props-callbag](https://www.npmjs.com/package/map-props-callbag)
+- [pullable](https://github.com/mperktold/callbag-pullable)
 - [reduxbag](https://github.com/jamesb3ll/reduxbag)
 - [redux-callbag](https://github.com/janryWang/redux-callbag)
 - [store](https://github.com/Risto-Stevcev/callbag-store)
