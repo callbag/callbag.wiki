@@ -65,6 +65,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [pause](https://github.com/felixdrp/callbag-pause)
 - [pausable](https://github.com/erikras/callbag-pausable)
 - [rescue](https://github.com/franciscotln/callbag-rescue)
+- [repeat](https://github.com/jopek/callbag-repeat)
 - [retry](https://github.com/Andarist/callbag-retry)
 - [scan](https://github.com/staltz/callbag-scan)
 - [time-interval](https://github.com/Andarist/callbag-time-interval)
