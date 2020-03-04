@@ -134,6 +134,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [replay-all](https://github.com/ds82/callbag-replay-all)
 - [share](https://github.com/staltz/callbag-share)
 - [subject](https://github.com/staltz/callbag-subject)
+- [distribute](https://github.com/kwv/callbag-distribute)
 
 ### Utilities
 
