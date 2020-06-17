@@ -111,6 +111,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [take](https://github.com/staltz/callbag-take)
 - [take-until](https://github.com/franciscotln/callbag-take-until)
 - [take-while](https://github.com/Andarist/callbag-take-while)
+- [take-to-finally](https://github.com/Pengeszikra/callbag-take-to-finally)
 
 ### Combination operators
 
