@@ -185,3 +185,4 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [java-callbag (Java)](https://github.com/mr-rampage/java-callbags)
 - [callbag.vim (VimScript)](https://github.com/prabirshrestha/callbag.vim)
 - [lua-callbag (Lua)](https://github.com/prabirshrestha/lua-callbag)
+- [swift-callbag (Swift)](https://github.com/cyclejs/callbagsg)
