@@ -183,6 +183,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [Wonka (ReasonML / TypeScript)](https://github.com/kitten/wonka)
 - [bs-callbag-basics (BuckleScript)](https://github.com/Risto-Stevcev/bs-callbag-basics) 
 - [java-callbag (Java)](https://github.com/mr-rampage/java-callbags)
+- [csharp-callbag (C#)](https://github.com/mr-rampage/csharp-callbags)
 - [callbag.vim (VimScript)](https://github.com/prabirshrestha/callbag.vim)
 - [lua-callbag (Lua)](https://github.com/prabirshrestha/lua-callbag)
 - [swift-callbag (Swift)](https://github.com/chuthin/Callbag)
