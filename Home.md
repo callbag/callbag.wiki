@@ -127,6 +127,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [sample-combine](https://github.com/krawaller/callbag-sample-combine)
 - [sample-when](https://github.com/Andarist/callbag-sample-when)
 - [start-with](https://github.com/krawaller/callbag-start-with)
+- [expr](https://github.com/loreanvictor/callbag-expr)
 
 ### Multicasting
 
