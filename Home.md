@@ -137,6 +137,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [share](https://github.com/staltz/callbag-share)
 - [subject](https://github.com/staltz/callbag-subject)
 - [distribute](https://github.com/kwv/callbag-distribute)
+- [state](https://github.com/loreanvictor/callbag-state)
 
 ### Utilities
 
