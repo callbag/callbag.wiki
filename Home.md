@@ -177,6 +177,9 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [html](https://github.com/Risto-Stevcev/callbag-html)
 - [use-callbag](https://github.com/Andarist/use-callbag)
 - [use-value-callbag](https://github.com/Andarist/use-value-callbag)
+- [jsx](https://github.com/loreanvictor/callbag-jsx)
+- [router](https://github.com/loreanvictor/callbag-router)
+- [form](https://github.com/loreanvictor/callbag-form)
 
 ## In other languages
 
