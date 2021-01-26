@@ -160,6 +160,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [basics](https://github.com/staltz/callbag-basics)
 - [basics-esmodules](https://www.npmjs.com/package/callbag-basics-esmodules)
 - [callbags](https://github.com/mixmix/callbags)
+- [common](https://github.com/loreanvictor/callbag-common)
 - [connect-react](https://github.com/krawaller/callbag-connect-react)
 - [couchdb](https://www.npmjs.com/package/callbag-couchdb)
 - [hashbag](https://www.npmjs.com/package/hashbag)
