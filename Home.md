@@ -22,6 +22,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - *Conversion from*:
   - [from](https://github.com/jadbox/callbag-from)
   - [from-async-iter](https://github.com/franciscotln/callbag-from-async-iter)
+  - [from-for-eachable](https://github.com/niieani/callbag-toolkit/tree/main/packages/callbag-from-for-eachable)
   - [from-function](https://github.com/krawaller/callbag-from-function)
   - [from-obs](https://github.com/staltz/callbag-from-obs)
   - [from-iter](https://github.com/staltz/callbag-from-iter)
@@ -160,6 +161,7 @@ Welcome to the Callbag wiki! Below you'll find an ever-increasing list of callba
 - [basics](https://github.com/staltz/callbag-basics)
 - [basics-esmodules](https://www.npmjs.com/package/callbag-basics-esmodules)
 - [callbags](https://github.com/mixmix/callbags)
+- [callbag-toolkit](https://github.com/niieani/callbag-toolkit)
 - [common](https://github.com/loreanvictor/callbag-common)
 - [connect-react](https://github.com/krawaller/callbag-connect-react)
 - [couchdb](https://www.npmjs.com/package/callbag-couchdb)
